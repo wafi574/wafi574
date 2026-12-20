@@ -5,7 +5,7 @@ Biomedical Engineering student at Mahidol University, Bangkok (international pro
 ## Projects
 - **Phenofit**: iPhone and Apple Watch fitness app. Logs workouts, graphs progress, tracks nutrition with AI, adjusts calorie targets from Apple Health. Three friends use it.
 - **[WristMouse](https://github.com/wafi574/WristMouse)** (in progress): Apple Watch app and Mac server to scroll and move the MacBook cursor from the wrist.
-- **Trading bot**: rules-based SPY trend bot on Alpaca paper trading, scheduled with GitHub Actions; Claude checks each trade for errors. Backtested 2008 to 2026.
+- **[Trading bot](https://github.com/wafi574/spy-trend-bot)**: rules-based SPY trend bot on Alpaca paper trading, scheduled with GitHub Actions; Claude checks each trade for errors. Backtested 2008 to 2026.
 - **[30 Days of Hackathon](https://github.com/wafi574/30-Days-Of-Hackathon)**: a free, self-paced 30-day challenge from beginner to entering hackathons.
 - **Biomedical circuits** (coursework, team of 3): blood-pressure alarm interface and PPG signal circuit, checked in SPICE.
 
